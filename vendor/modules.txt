@@ -52,7 +52,7 @@ github.com/thediveo/enumflag/v2
 # github.com/thessem/zap-prettyconsole v0.7.0
 ## explicit; go 1.23
 github.com/thessem/zap-prettyconsole
-# github.com/zalando/go-keyring v0.2.8
+# github.com/zalando/go-keyring v0.2.9
 ## explicit; go 1.18
 github.com/zalando/go-keyring
 github.com/zalando/go-keyring/internal/shellescape
